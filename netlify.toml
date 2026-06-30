@@ -1,0 +1,12 @@
+[build]
+  command = "npm run build"
+  # No "publish" directory is set — the official Next.js Runtime plugin
+  # (auto-installed by Netlify when it detects a Next.js app) handles
+  # output, API routes (as Netlify Functions), image optimization, and
+  # ISR/SSG automatically. Setting "publish" manually can break it.
+
+[build.environment]
+  NODE_VERSION = "20"
+
+[[plugins]]
+  package = "@netlify/plugin-nextjs"
